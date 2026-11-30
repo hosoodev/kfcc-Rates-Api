@@ -1,22 +1,17 @@
 {
-  "last_checked_at": "2026-11-30T10:30:56.893013",
+  "last_checked_at": "2026-11-30T12:30:53.466060",
   "last_modified_at": "2026-11-30T10:30:56.893013",
   "status": "success",
-  "description": "성공: 총 4개 금고(상도중앙(본점), 정읍(본점), 하나(본점), 광진중앙(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 957,
       "total_items": 957,
       "last_updated_at": "2026-11-30T10:30:56.893013",
-      "updated_banks_count": 4,
-      "description": "4개 금고 금리 변동 발생",
-      "changed_bank_names": [
-        "상도중앙(본점)",
-        "광진중앙(본점)",
-        "정읍(본점)",
-        "하나(본점)"
-      ]
+      "updated_banks_count": 0,
+      "description": "금리 변동 없음",
+      "changed_bank_names": []
     },
     "saving": {
       "total_banks": 845,
@@ -38,9 +33,9 @@
   "last_base_success_at": "2026-11-30T03:16:09.330573+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-11-30T10:30:56.894872+09:00",
+  "last_patch_success_at": "2026-11-30T12:30:53.468014+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 7.25,
+  "base_age_hours": 9.25,
   "base_status": "success"
 }
