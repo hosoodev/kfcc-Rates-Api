@@ -1,27 +1,29 @@
 {
-  "last_checked_at": "2026-12-04T12:30:42.806316",
-  "last_modified_at": "2026-12-04T12:30:42.806316",
+  "last_checked_at": "2026-12-04T14:30:48.756440",
+  "last_modified_at": "2026-12-04T14:30:48.756440",
   "status": "success",
-  "description": "성공: 총 1개 금고(동부(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 2개 금고(산남(본점))의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 957,
       "total_items": 957,
-      "last_updated_at": "2026-12-04T12:30:42.806316",
+      "last_updated_at": "2026-12-04T14:30:48.756440",
       "updated_banks_count": 1,
       "description": "1개 금고 금리 변동 발생",
       "changed_bank_names": [
-        "동부(본점)"
+        "산남(본점)"
       ]
     },
     "saving": {
       "total_banks": 847,
       "total_items": 1618,
-      "last_updated_at": "2026-12-04T03:20:03.495691",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-04T14:30:48.756440",
+      "updated_banks_count": 1,
+      "description": "1개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "산남(본점)"
+      ]
     },
     "demand": {
       "total_banks": 1134,
@@ -35,9 +37,9 @@
   "last_base_success_at": "2026-12-04T03:16:26.503785+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-04T12:30:42.808709+09:00",
+  "last_patch_success_at": "2026-12-04T14:30:48.758944+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 9.24,
+  "base_age_hours": 11.24,
   "base_status": "success"
 }
