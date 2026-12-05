@@ -1,16 +1,16 @@
 {
-  "last_checked_at": "2026-12-06T03:16:12.965064",
-  "last_modified_at": "2026-12-06T03:16:12.965064",
+  "last_checked_at": "2026-12-06T03:18:13.125235",
+  "last_modified_at": "2026-12-06T03:18:13.125235",
   "status": "success",
-  "description": "성공: 총 2052개 금고(동신(본점), 성동(본점), 새청주(본점), 서울북부(본점), 신암(본점) 외 936곳)의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 2049개 금고(영천(본점), 마포역(본점), 부평동부(본점), 푸른(본점), 용주(본점) 외 935곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 951,
       "total_items": 951,
-      "last_updated_at": "2026-12-06T03:16:12.965064",
-      "updated_banks_count": 573,
-      "description": "573개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-06T03:18:13.125235",
+      "updated_banks_count": 571,
+      "description": "571개 금고 금리 변동 발생",
       "changed_bank_names": [
         "서울개인택시조합(강남)",
         "청담동(본점)",
@@ -19,8 +19,6 @@
         "강남중앙(본점)",
         "송파중앙(본점)",
         "서울제일(본점)",
-        "가락(본점)",
-        "서울송파(본점)",
         "서울중앙(본점)",
         "잠실(본점)",
         "은천(본점)",
@@ -590,7 +588,7 @@
     "saving": {
       "total_banks": 841,
       "total_items": 1606,
-      "last_updated_at": "2026-12-06T03:16:12.965064",
+      "last_updated_at": "2026-12-06T03:18:13.125235",
       "updated_banks_count": 502,
       "description": "502개 금고 금리 변동 발생",
       "changed_bank_names": [
@@ -1101,9 +1099,9 @@
     "demand": {
       "total_banks": 1128,
       "total_items": 2141,
-      "last_updated_at": "2026-12-06T03:16:12.965064",
-      "updated_banks_count": 977,
-      "description": "977개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-06T03:18:13.125235",
+      "updated_banks_count": 976,
+      "description": "976개 금고 금리 변동 발생",
       "changed_bank_names": [
         "대왕(본점)",
         "청담동(본점)",
@@ -1484,7 +1482,6 @@
         "중평(본점)",
         "더조은(본점)",
         "에이스(군위)",
-        "경북대학교병원(칠곡병원)",
         "바른(본점)",
         "와룡(본점)",
         "서대구(본점)",
@@ -2088,9 +2085,9 @@
   "last_base_success_at": "2026-12-06T03:16:14.196175+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-06T02:30:44.960612+09:00",
+  "last_patch_success_at": "2026-12-06T03:18:13.129791+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 0.0,
+  "base_age_hours": 0.03,
   "base_status": "success"
 }
