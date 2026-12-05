@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T02:30:44+09:00",
+  "updated_at": "2026-12-06T03:16:12+09:00",
   "gmgoCd": "3827",
   "name": "삼성전자",
   "meta": {
@@ -141,12 +141,6 @@
       "district": "수원시"
     },
     {
-      "gmgoCd": "3809",
-      "name": "서호",
-      "province": "경기",
-      "district": "수원시"
-    },
-    {
       "gmgoCd": "3815",
       "name": "팔달",
       "province": "경기",
@@ -161,6 +155,12 @@
     {
       "gmgoCd": "3823",
       "name": "마이크로웍스",
+      "province": "경기",
+      "district": "수원시"
+    },
+    {
+      "gmgoCd": "3826",
+      "name": "삼성전기",
       "province": "경기",
       "district": "수원시"
     }
