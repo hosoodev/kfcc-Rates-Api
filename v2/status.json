@@ -1,20 +1,18 @@
 {
-  "last_checked_at": "2026-12-08T10:30:51.422336",
-  "last_modified_at": "2026-12-08T10:30:51.422336",
+  "last_checked_at": "2026-12-08T12:30:47.207149",
+  "last_modified_at": "2026-12-08T12:30:47.207149",
   "status": "success",
-  "description": "성공: 총 3개 금고(이천(본점), 북구(본점), 중앙(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 1개 금고(구미강동(본점))의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 952,
       "total_items": 952,
-      "last_updated_at": "2026-12-08T10:30:51.422336",
-      "updated_banks_count": 3,
-      "description": "3개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-08T12:30:47.207149",
+      "updated_banks_count": 1,
+      "description": "1개 금고 금리 변동 발생",
       "changed_bank_names": [
-        "이천(본점)",
-        "북구(본점)",
-        "중앙(본점)"
+        "구미강동(본점)"
       ]
     },
     "saving": {
@@ -37,9 +35,9 @@
   "last_base_success_at": "2026-12-08T03:16:36.253124+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-08T10:30:51.424697+09:00",
+  "last_patch_success_at": "2026-12-08T12:30:47.209897+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 7.24,
+  "base_age_hours": 9.24,
   "base_status": "success"
 }
