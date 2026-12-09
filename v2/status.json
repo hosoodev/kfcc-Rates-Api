@@ -1,18 +1,22 @@
 {
-  "last_checked_at": "2026-12-09T10:30:42.887575",
-  "last_modified_at": "2026-12-09T10:30:42.887575",
+  "last_checked_at": "2026-12-09T12:30:56.938104",
+  "last_modified_at": "2026-12-09T12:30:56.938104",
   "status": "success",
-  "description": "성공: 총 1개 금고(세검정(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 5개 금고(용두(본점), 노량진(본점), 중앙(본점), 서제주(본점), 연지(본점))의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 952,
       "total_items": 952,
-      "last_updated_at": "2026-12-09T10:30:42.887575",
-      "updated_banks_count": 1,
-      "description": "1개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-09T12:30:56.938104",
+      "updated_banks_count": 5,
+      "description": "5개 금고 금리 변동 발생",
       "changed_bank_names": [
-        "세검정(본점)"
+        "노량진(본점)",
+        "용두(본점)",
+        "연지(본점)",
+        "중앙(본점)",
+        "서제주(본점)"
       ]
     },
     "saving": {
@@ -35,9 +39,9 @@
   "last_base_success_at": "2026-12-09T03:15:20.739590+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-09T10:30:42.889983+09:00",
+  "last_patch_success_at": "2026-12-09T12:30:56.939791+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 7.26,
+  "base_age_hours": 9.26,
   "base_status": "success"
 }
