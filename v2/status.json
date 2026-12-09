@@ -1,18 +1,18 @@
 {
-  "last_checked_at": "2026-12-09T08:30:44.715525",
-  "last_modified_at": "2026-12-09T08:30:44.715525",
+  "last_checked_at": "2026-12-09T10:30:42.887575",
+  "last_modified_at": "2026-12-09T10:30:42.887575",
   "status": "success",
-  "description": "성공: 총 1개 금고(성북(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 1개 금고(세검정(본점))의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 952,
       "total_items": 952,
-      "last_updated_at": "2026-12-09T08:30:44.715525",
+      "last_updated_at": "2026-12-09T10:30:42.887575",
       "updated_banks_count": 1,
       "description": "1개 금고 금리 변동 발생",
       "changed_bank_names": [
-        "성북(본점)"
+        "세검정(본점)"
       ]
     },
     "saving": {
@@ -35,9 +35,9 @@
   "last_base_success_at": "2026-12-09T03:15:20.739590+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-09T08:30:44.718572+09:00",
+  "last_patch_success_at": "2026-12-09T10:30:42.889983+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 5.26,
+  "base_age_hours": 7.26,
   "base_status": "success"
 }
