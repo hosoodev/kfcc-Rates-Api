@@ -1,18 +1,23 @@
 {
-  "last_checked_at": "2026-12-10T08:30:47.435884",
-  "last_modified_at": "2026-12-10T08:30:47.435884",
+  "last_checked_at": "2026-12-10T10:30:53.388694",
+  "last_modified_at": "2026-12-10T10:30:53.388694",
   "status": "success",
-  "description": "성공: 총 1개 금고(청파(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 6개 금고(도림(본점), 노원(본점), 성수2가1동(본점), 효창(본점), 청과(본점) 외 1곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 952,
       "total_items": 952,
-      "last_updated_at": "2026-12-10T08:30:47.435884",
-      "updated_banks_count": 1,
-      "description": "1개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-10T10:30:53.388694",
+      "updated_banks_count": 6,
+      "description": "6개 금고 금리 변동 발생",
       "changed_bank_names": [
-        "청파(본점)"
+        "강남영동(본점)",
+        "도림(본점)",
+        "노원(본점)",
+        "청과(본점)",
+        "효창(본점)",
+        "성수2가1동(본점)"
       ]
     },
     "saving": {
@@ -35,9 +40,9 @@
   "last_base_success_at": "2026-12-10T03:15:06.831742+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-10T08:30:47.438898+09:00",
+  "last_patch_success_at": "2026-12-10T10:30:53.391270+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 5.26,
+  "base_age_hours": 7.26,
   "base_status": "success"
 }
