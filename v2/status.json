@@ -1,25 +1,49 @@
 {
-  "last_checked_at": "2026-12-11T21:30:46.044221",
-  "last_modified_at": "2026-12-11T10:30:45.598301",
+  "last_checked_at": "2026-12-12T02:31:12.306810",
+  "last_modified_at": "2026-12-12T02:31:12.306810",
   "status": "success",
-  "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
+  "description": "성공: 총 22개 금고(대연중앙(본점), 대학로(본점), 영해(본점), 구로5동(본점), 배봉(본점) 외 13곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 955,
       "total_items": 955,
-      "last_updated_at": "2026-12-11T10:30:45.598301",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-12T02:31:12.306810",
+      "updated_banks_count": 17,
+      "description": "17개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "관악(본점)",
+        "영등포중앙(본점)",
+        "배봉(본점)",
+        "대학로(본점)",
+        "대연중앙(본점)",
+        "청룡동(본점)",
+        "부산동구(본점)",
+        "지저(본점)",
+        "드림(본점)",
+        "무등(본점)",
+        "예스(본점)",
+        "대전미래(본점)",
+        "늘푸른(본점)",
+        "화성(본점)",
+        "내남(본점)",
+        "영해(본점)",
+        "상모(본점)"
+      ]
     },
     "saving": {
       "total_banks": 845,
       "total_items": 1613,
-      "last_updated_at": "2026-12-11T03:17:26.409234",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-12T02:31:12.306810",
+      "updated_banks_count": 5,
+      "description": "5개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "구로5동(본점)",
+        "부산동구(본점)",
+        "예스(본점)",
+        "대전미래(본점)",
+        "내남(본점)"
+      ]
     },
     "demand": {
       "total_banks": 1133,
@@ -33,9 +57,9 @@
   "last_base_success_at": "2026-12-11T03:15:19.414908+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-11T21:30:46.046026+09:00",
+  "last_patch_success_at": "2026-12-12T02:31:12.308659+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 18.26,
+  "base_age_hours": 23.26,
   "base_status": "success"
 }
