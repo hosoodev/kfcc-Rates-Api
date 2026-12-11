@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T02:31:11+09:00",
+  "updated_at": "2026-12-12T03:14:33+09:00",
   "gmgoCd": "1305",
   "name": "동구중앙",
   "meta": {
@@ -44,7 +44,7 @@
       "상상모바일통장": {
         "0": {
           "r": 0.05,
-          "s": "m"
+          "s": "w"
         }
       }
     }
@@ -93,12 +93,6 @@
   ],
   "nearby_branches": [
     {
-      "gmgoCd": "1303",
-      "name": "초량3동",
-      "province": "부산",
-      "district": "동구"
-    },
-    {
       "gmgoCd": "1306",
       "name": "수정",
       "province": "부산",
@@ -119,6 +113,12 @@
     {
       "gmgoCd": "1316",
       "name": "부산동구",
+      "province": "부산",
+      "district": "동구"
+    },
+    {
+      "gmgoCd": "1318",
+      "name": "범일5동",
       "province": "부산",
       "district": "동구"
     }
