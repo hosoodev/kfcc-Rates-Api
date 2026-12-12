@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T02:30:39+09:00",
+  "updated_at": "2026-12-13T03:14:51+09:00",
   "gmgoCd": "0920",
   "name": "노량진수산",
   "meta": {
@@ -86,12 +86,6 @@
       "district": "동작구"
     },
     {
-      "gmgoCd": "0902",
-      "name": "노량진",
-      "province": "서울",
-      "district": "동작구"
-    },
-    {
       "gmgoCd": "0903",
       "name": "상도",
       "province": "서울",
@@ -106,6 +100,12 @@
     {
       "gmgoCd": "0906",
       "name": "상도중앙",
+      "province": "서울",
+      "district": "동작구"
+    },
+    {
+      "gmgoCd": "0909",
+      "name": "흑석",
       "province": "서울",
       "district": "동작구"
     }
