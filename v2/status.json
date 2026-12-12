@@ -1,16 +1,16 @@
 {
-  "last_checked_at": "2026-12-13T03:14:52.610994",
-  "last_modified_at": "2026-12-13T03:14:52.610994",
+  "last_checked_at": "2026-12-13T03:17:00.130735",
+  "last_modified_at": "2026-12-13T03:17:00.130735",
   "status": "success",
-  "description": "성공: 총 2089개 금고(중울산(본점), 다대동(본점), 동포항(본점), 서귀포동부(본점), 파주(본점) 외 930곳)의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 2086개 금고(제일(본점), 신내동(본점), 홍천(본점), 원주중앙(본점), 북울산(본점) 외 929곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2026-12-13T03:14:52.610994",
-      "updated_banks_count": 591,
-      "description": "591개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-13T03:17:00.130735",
+      "updated_banks_count": 589,
+      "description": "589개 금고 금리 변동 발생",
       "changed_bank_names": [
         "서울개인택시조합(강남)",
         "청담동(본점)",
@@ -23,7 +23,6 @@
         "서울강동(본점)",
         "신도림(본점)",
         "구로5동(본점)",
-        "디지털(본점)",
         "오류1동(본점)",
         "고척(본점)",
         "오류2동(본점)",
@@ -381,7 +380,6 @@
         "포천(본점)",
         "의왕(본점)",
         "이천(본점)",
-        "파주(본점)",
         "의정부동부(본점)",
         "의정부신곡(본점)",
         "의정부서부(본점)",
@@ -608,7 +606,7 @@
     "saving": {
       "total_banks": 834,
       "total_items": 1593,
-      "last_updated_at": "2026-12-13T03:14:52.610994",
+      "last_updated_at": "2026-12-13T03:17:00.130735",
       "updated_banks_count": 527,
       "description": "527개 금고 금리 변동 발생",
       "changed_bank_names": [
@@ -1144,9 +1142,9 @@
     "demand": {
       "total_banks": 1120,
       "total_items": 2127,
-      "last_updated_at": "2026-12-13T03:14:52.610994",
-      "updated_banks_count": 971,
-      "description": "971개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-13T03:17:00.130735",
+      "updated_banks_count": 970,
+      "description": "970개 금고 금리 변동 발생",
       "changed_bank_names": [
         "대왕(본점)",
         "청담동(본점)",
@@ -1511,7 +1509,6 @@
         "공산(본점)",
         "반야월(본점)",
         "아양(본점)",
-        "경북대학교병원(칠곡병원)",
         "팔공(본점)",
         "동신(본점)",
         "칠성(본점)",
@@ -2125,9 +2122,9 @@
   "last_base_success_at": "2026-12-13T03:14:53.842163+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-13T02:30:40.372410+09:00",
+  "last_patch_success_at": "2026-12-13T03:17:00.133960+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 0.0,
+  "base_age_hours": 0.04,
   "base_status": "success"
 }
