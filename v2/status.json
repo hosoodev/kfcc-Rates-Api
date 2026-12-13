@@ -1,25 +1,44 @@
 {
-  "last_checked_at": "2026-12-13T21:30:58.074239",
-  "last_modified_at": "2026-12-13T03:17:00.130735",
+  "last_checked_at": "2026-12-14T02:30:48.506257",
+  "last_modified_at": "2026-12-14T02:30:48.506257",
   "status": "success",
-  "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
+  "description": "성공: 총 17개 금고(온천3동(본점), 포남(본점), 평상(본점), 오봉(본점), 으뜸(본점) 외 9곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2026-12-13T03:17:00.130735",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-14T02:30:48.506257",
+      "updated_banks_count": 10,
+      "description": "10개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "서울강동(본점)",
+        "광진중앙(본점)",
+        "용산(본점)",
+        "온천3동(본점)",
+        "오봉(본점)",
+        "평상(본점)",
+        "서양(본점)",
+        "으뜸(본점)",
+        "단양(본점)",
+        "남김해(본점)"
+      ]
     },
     "saving": {
       "total_banks": 834,
       "total_items": 1593,
-      "last_updated_at": "2026-12-13T03:17:00.130735",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-14T02:30:48.506257",
+      "updated_banks_count": 7,
+      "description": "7개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "서울강동(본점)",
+        "우리들(본점)",
+        "도화2동(본점)",
+        "서양(본점)",
+        "포남(본점)",
+        "단양(본점)",
+        "구미강동(본점)"
+      ]
     },
     "demand": {
       "total_banks": 1120,
@@ -33,9 +52,9 @@
   "last_base_success_at": "2026-12-13T03:14:53.842163+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-13T21:30:58.076687+09:00",
+  "last_patch_success_at": "2026-12-14T02:30:48.508185+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 18.27,
+  "base_age_hours": 23.27,
   "base_status": "success"
 }
