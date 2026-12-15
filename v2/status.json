@@ -1,18 +1,21 @@
 {
-  "last_checked_at": "2026-12-15T08:30:47.719347",
-  "last_modified_at": "2026-12-15T08:30:47.719347",
+  "last_checked_at": "2026-12-15T10:30:50.362742",
+  "last_modified_at": "2026-12-15T10:30:50.362742",
   "status": "success",
-  "description": "성공: 총 1개 금고(청파(본점))의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 4개 금고(관악(본점), 한강(본점), e-푸른(본점), 중앙(본점))의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2026-12-15T08:30:47.719347",
-      "updated_banks_count": 1,
-      "description": "1개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-15T10:30:50.362742",
+      "updated_banks_count": 4,
+      "description": "4개 금고 금리 변동 발생",
       "changed_bank_names": [
-        "청파(본점)"
+        "관악(본점)",
+        "한강(본점)",
+        "e-푸른(본점)",
+        "중앙(본점)"
       ]
     },
     "saving": {
@@ -35,9 +38,9 @@
   "last_base_success_at": "2026-12-15T03:14:53.111539+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-15T08:30:47.721866+09:00",
+  "last_patch_success_at": "2026-12-15T10:30:50.364754+09:00",
   "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
   "last_patch_error": null,
-  "base_age_hours": 5.27,
+  "base_age_hours": 7.27,
   "base_status": "success"
 }
