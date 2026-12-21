@@ -34,8 +34,8 @@
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
   "last_patch_success_at": "2026-12-21T12:30:48.849374+09:00",
-  "last_patch_failure_at": "2026-11-28T10:00:04.508225+09:00",
-  "last_patch_error": null,
-  "base_age_hours": 9.26,
+  "last_patch_failure_at": "2026-12-21T16:00:04.361452+09:00",
+  "last_patch_error": "Collection failed; see private Actions log",
+  "base_age_hours": 12.75,
   "base_status": "success"
 }
