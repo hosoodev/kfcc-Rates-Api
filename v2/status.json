@@ -1,25 +1,37 @@
 {
-  "last_checked_at": "2026-12-21T21:30:57.507325",
-  "last_modified_at": "2026-12-21T16:30:36.917951",
+  "last_checked_at": "2026-12-22T02:30:56.784088",
+  "last_modified_at": "2026-12-22T02:30:56.784088",
   "status": "success",
-  "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
+  "description": "성공: 총 10개 금고(용호(본점), 아현(본점), 무태(본점), 송정(본점), 남인천(본점) 외 4곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2026-12-21T16:30:36.917951",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-22T02:30:56.784088",
+      "updated_banks_count": 6,
+      "description": "6개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "용호(본점)",
+        "남부산(본점)",
+        "무태(본점)",
+        "정다운(본점)",
+        "전곡(본점)",
+        "송정(본점)"
+      ]
     },
     "saving": {
       "total_banks": 834,
       "total_items": 1593,
-      "last_updated_at": "2026-12-21T03:16:52.506786",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-22T02:30:56.784088",
+      "updated_banks_count": 4,
+      "description": "4개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "아현(본점)",
+        "성수포레(본점)",
+        "남인천(본점)",
+        "전곡(본점)"
+      ]
     },
     "demand": {
       "total_banks": 1120,
@@ -33,9 +45,9 @@
   "last_base_success_at": "2026-12-21T03:14:59.997340+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-21T21:30:57.508877+09:00",
+  "last_patch_success_at": "2026-12-22T02:30:56.785773+09:00",
   "last_patch_failure_at": "2026-12-21T16:00:04.361452+09:00",
   "last_patch_error": null,
-  "base_age_hours": 18.27,
+  "base_age_hours": 23.27,
   "base_status": "success"
 }
