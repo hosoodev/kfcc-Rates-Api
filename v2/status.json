@@ -1,17 +1,25 @@
 {
-  "last_checked_at": "2026-12-22T08:30:43.614349",
-  "last_modified_at": "2026-12-22T03:16:28.810715",
+  "last_checked_at": "2026-12-22T10:30:57.842657",
+  "last_modified_at": "2026-12-22T10:30:57.842657",
   "status": "success",
-  "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
+  "description": "성공: 총 7개 금고(더좋은(본점), 공산(본점), 문래동(본점), 금호(본점), 청파(본점) 외 2곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2026-12-22T03:16:28.810715",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2026-12-22T10:30:57.842657",
+      "updated_banks_count": 7,
+      "description": "7개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "문래동(본점)",
+        "금호(본점)",
+        "청파(본점)",
+        "더좋은(본점)",
+        "종로3.4가(본점)",
+        "공산(본점)",
+        "동부(본점)"
+      ]
     },
     "saving": {
       "total_banks": 834,
@@ -33,9 +41,9 @@
   "last_base_success_at": "2026-12-22T03:14:36.582938+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-22T08:30:43.616564+09:00",
+  "last_patch_success_at": "2026-12-22T10:30:57.845008+09:00",
   "last_patch_failure_at": "2026-12-21T16:00:04.361452+09:00",
   "last_patch_error": null,
-  "base_age_hours": 5.27,
+  "base_age_hours": 7.27,
   "base_status": "success"
 }
