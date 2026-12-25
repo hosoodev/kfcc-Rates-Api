@@ -1,16 +1,16 @@
 {
-  "last_checked_at": "2026-12-26T03:14:45.528162",
-  "last_modified_at": "2026-12-26T03:14:45.528162",
+  "last_checked_at": "2026-12-26T03:16:41.036327",
+  "last_modified_at": "2026-12-26T03:16:41.036327",
   "status": "success",
-  "description": "성공: 총 2118개 금고(신강동(본점), 민락동(본점), 밀양(본점), 서제주(본점), 미송(본점) 외 932곳)의 데이터 변동이 감지되었습니다.",
+  "description": "성공: 총 2114개 금고(은천(본점), 반월중앙(본점), 진안(본점), 평택(본점), 동광(본점) 외 932곳)의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2026-12-26T03:14:45.528162",
-      "updated_banks_count": 602,
-      "description": "602개 금고 금리 변동 발생",
+      "last_updated_at": "2026-12-26T03:16:41.036327",
+      "updated_banks_count": 598,
+      "description": "598개 금고 금리 변동 발생",
       "changed_bank_names": [
         "서울개인택시조합(강남)",
         "청담동(본점)",
@@ -18,7 +18,6 @@
         "서초(본점)",
         "송파중앙(본점)",
         "서울제일(본점)",
-        "서울송파(본점)",
         "서울중앙(본점)",
         "잠실(본점)",
         "관악(본점)",
@@ -70,11 +69,9 @@
         "신내동(본점)",
         "묵동화랑(본점)",
         "서울미래(본점)",
-        "길음중앙(본점)",
         "북서울(본점)",
         "서울북부(본점)",
         "서울누리(본점)",
-        "서울으뜸(본점)",
         "서울은평(본점)",
         "갈현동(본점)",
         "구산동(본점)",
@@ -114,7 +111,6 @@
         "종로숭인(본점)",
         "민락동(본점)",
         "수영(본점)",
-        "회현동(본점)",
         "명동(본점)",
         "동화동(본점)",
         "신중앙(본점)",
@@ -619,7 +615,7 @@
     "saving": {
       "total_banks": 834,
       "total_items": 1593,
-      "last_updated_at": "2026-12-26T03:14:45.528162",
+      "last_updated_at": "2026-12-26T03:16:41.036327",
       "updated_banks_count": 546,
       "description": "546개 금고 금리 변동 발생",
       "changed_bank_names": [
@@ -1174,7 +1170,7 @@
     "demand": {
       "total_banks": 1120,
       "total_items": 2127,
-      "last_updated_at": "2026-12-26T03:14:45.528162",
+      "last_updated_at": "2026-12-26T03:16:41.036327",
       "updated_banks_count": 970,
       "description": "970개 금고 금리 변동 발생",
       "changed_bank_names": [
@@ -2154,9 +2150,9 @@
   "last_base_success_at": "2026-12-26T03:14:47.441092+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2026-12-26T02:30:47.903633+09:00",
+  "last_patch_success_at": "2026-12-26T03:16:41.038677+09:00",
   "last_patch_failure_at": "2026-12-22T20:00:01.015068+09:00",
   "last_patch_error": null,
-  "base_age_hours": 0.0,
+  "base_age_hours": 0.03,
   "base_status": "success"
 }
