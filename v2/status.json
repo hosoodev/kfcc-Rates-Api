@@ -1,25 +1,32 @@
 {
-  "last_checked_at": "2027-01-01T21:30:40.483982",
-  "last_modified_at": "2027-01-01T03:16:44.894485",
+  "last_checked_at": "2027-01-02T02:30:54.828384",
+  "last_modified_at": "2027-01-02T02:30:54.828384",
   "status": "success",
-  "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
+  "description": "성공: 총 5개 금고(대림동(본점), 동원주(본점), 상모(본점), 금오(본점))의 데이터 변동이 감지되었습니다.",
   "version": "2.0",
   "stats": {
     "deposit": {
       "total_banks": 943,
       "total_items": 943,
-      "last_updated_at": "2027-01-01T03:16:44.894485",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2027-01-02T02:30:54.828384",
+      "updated_banks_count": 4,
+      "description": "4개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "대림동(본점)",
+        "동원주(본점)",
+        "금오(본점)",
+        "상모(본점)"
+      ]
     },
     "saving": {
       "total_banks": 834,
       "total_items": 1593,
-      "last_updated_at": "2027-01-01T03:16:44.894485",
-      "updated_banks_count": 0,
-      "description": "금리 변동 없음",
-      "changed_bank_names": []
+      "last_updated_at": "2027-01-02T02:30:54.828384",
+      "updated_banks_count": 1,
+      "description": "1개 금고 금리 변동 발생",
+      "changed_bank_names": [
+        "동원주(본점)"
+      ]
     },
     "demand": {
       "total_banks": 1120,
@@ -33,9 +40,9 @@
   "last_base_success_at": "2027-01-01T03:14:47.466017+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2027-01-01T21:30:40.486285+09:00",
+  "last_patch_success_at": "2027-01-02T02:30:54.830647+09:00",
   "last_patch_failure_at": "2026-12-29T04:45:56.923252+09:00",
   "last_patch_error": null,
-  "base_age_hours": 18.26,
+  "base_age_hours": 23.27,
   "base_status": "success"
 }
