@@ -1,5 +1,5 @@
 {
-  "last_checked_at": "2027-01-02T08:30:40.077475",
+  "last_checked_at": "2027-01-02T10:30:37.446146",
   "last_modified_at": "2027-01-02T03:16:43.984970",
   "status": "success",
   "description": "성공: 금리 변동 사항이 데이터베이스와 일치하여 업데이트가 스킵되었습니다.",
@@ -33,9 +33,9 @@
   "last_base_success_at": "2027-01-02T03:14:36.295520+09:00",
   "last_base_failure_at": "2026-11-02T00:04:04.189385+09:00",
   "last_base_error": null,
-  "last_patch_success_at": "2027-01-02T08:30:40.080274+09:00",
+  "last_patch_success_at": "2027-01-02T10:30:37.448645+09:00",
   "last_patch_failure_at": "2026-12-29T04:45:56.923252+09:00",
   "last_patch_error": null,
-  "base_age_hours": 5.27,
+  "base_age_hours": 7.27,
   "base_status": "success"
 }
